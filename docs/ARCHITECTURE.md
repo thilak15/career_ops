@@ -99,12 +99,13 @@ Scripts maintain data consistency:
 | `normalize-statuses.mjs` | Maps status aliases to canonical values |
 | `cv-sync-check.mjs` | Validates setup consistency |
 
-## Dashboard TUI
+## Web Dashboard (Next.js)
 
-The `dashboard/` directory contains a standalone Go TUI application that visualizes the pipeline:
+The `dashboard/` directory contains a Next.js + React + Tailwind web app (run with `npm run dashboard` from the repo root, served at `http://localhost:3050`):
 
-- Filter tabs: All, Evaluada, Aplicado, Entrevista, Top >=4, No Aplicar
-- Sort modes: Score, Date, Company, Status
-- Grouped/flat view
-- Lazy-loaded report previews
-- Inline status picker
+- **Pipeline** — pending/evaluated inbox from `data/pipeline.json`, with mark-applied and discard actions, plus buttons to run `scan.mjs`, `bulk-evaluate.mjs`, and `merge-tracker.mjs` with live log streaming (SSE)
+- **Tracker** — `data/applications.md` table with filter tabs (All, Evaluated, Applied, Interview, Top >=4, Skip), sort modes (Score, Date, Company, Status), and inline status editing written back to the file
+- **Reports** — searchable list of `reports/*.md` with rendered markdown viewer
+- **Analytics** — pipeline funnel, score distribution, conversion rates, weekly activity
+
+API route handlers (Node runtime, local only) read and write the markdown/JSON data files directly; the career-ops root is resolved as the parent directory of `dashboard/`.

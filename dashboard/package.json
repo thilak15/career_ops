@@ -1,0 +1,20 @@
+{
+  "name": "career-ops-dashboard",
+  "private": true,
+  "description": "Next.js web dashboard for the career-ops job search pipeline",
+  "scripts": {
+    "dev": "next dev -p 3050",
+    "build": "next build",
+    "start": "next start -p 3050"
+  },
+  "dependencies": {
+    "marked": "^18.0.5",
+    "next": "^16.2.10",
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.2",
+    "tailwindcss": "^4.3.2"
+  }
+}

@@ -6,9 +6,9 @@
 
 Users download the code, run it on their own machines, and connect it to their own AI provider (Anthropic, OpenAI, or any other). The maintainers have no visibility into, control over, or responsibility for how the tool is used after download.
 
-## 2. Data Privacy (GDPR)
+## 2. Data Privacy
 
-The maintainers do not act as a Data Controller or Data Processor under GDPR or any other data protection regulation.
+The maintainers do not act as a data controller or data processor under any data protection regulation.
 
 - All Personal Identifiable Information (PII) you input — CVs, contact details, career history — is processed locally on your machine.
 - When you use an AI CLI tool (Claude Code, Codex, OpenCode), your data is sent directly to the AI provider you chose. Review their privacy policies.
@@ -31,7 +31,6 @@ career-ops interacts with career portals and job boards (Greenhouse, Lever, Ashb
 - Do not use this tool to scrape platforms that prohibit automated access.
 - Do not use this tool to spam employers, overwhelm ATS systems, or submit mass applications.
 - Any consequences from ToS violations — including IP bans, account restrictions, or legal action from platforms — are solely the responsibility of the user.
-- The maintainers actively reject contributions that facilitate ToS violations (see CONTRIBUTING.md).
 
 ## 5. Acceptable Use
 
@@ -49,24 +48,20 @@ Unacceptable use includes:
 - Submitting AI-generated content without verifying its accuracy
 - Using the tool to discriminate, deceive, or misrepresent qualifications
 
-## 6. EU AI Act
-
-Because this tool runs locally, is free, and is open-source, the maintainers are not placing an AI system on the market or putting one into service under the EU AI Act. Users who deploy the tool in a commercial or organizational context should assess their own obligations under the AI Act.
-
-## 7. Indemnification
+## 6. Indemnification
 
 By using career-ops, you agree to indemnify, defend, and hold harmless the authors, contributors, and any affiliated parties from and against any and all claims, damages, losses, liabilities, costs, and expenses (including reasonable attorneys' fees) arising from your use of this software, your violation of these terms, or your violation of any third-party terms of service.
 
-## 8. Cost Responsibility
+## 7. Cost Responsibility
 
 If you use paid AI providers (Anthropic API, OpenAI API, etc.), you are solely responsible for monitoring and managing your own token usage and associated costs. The maintainers are not responsible for unexpected charges.
 
-## 9. MIT License
+## 8. MIT License
 
 As stated in the [LICENSE](LICENSE) file:
 
 > THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
-## 10. Changes
+## 9. Changes
 
 This disclaimer may be updated as the project evolves. Users are encouraged to review it periodically.

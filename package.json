@@ -4,17 +4,24 @@
   "description": "AI-powered job search pipeline built on Claude Code",
   "scripts": {
     "doctor": "node doctor.mjs",
+    "dashboard": "npm run dev --prefix dashboard",
+    "dashboard:build": "npm run build --prefix dashboard",
+    "dashboard:start": "npm run start --prefix dashboard",
     "verify": "node verify-pipeline.mjs",
     "normalize": "node normalize-statuses.mjs",
     "dedup": "node dedup-tracker.mjs",
     "merge": "node merge-tracker.mjs",
     "pdf": "node generate-pdf.mjs",
     "sync-check": "node cv-sync-check.mjs",
-    "update:check": "node update-system.mjs check",
-    "update": "node update-system.mjs apply",
-    "rollback": "node update-system.mjs rollback",
     "liveness": "node check-liveness.mjs",
-    "scan": "node scan.mjs"
+    "scan": "node scan.mjs",
+    "scan:agg": "node scan-aggregators.mjs",
+    "scan:community": "node scan-community.mjs",
+    "scan:email": "node scan-email.mjs",
+    "scan:all": "node scan.mjs && node scan-aggregators.mjs && node scan-community.mjs",
+    "obscura:start": "node obscura-ctl.mjs start",
+    "obscura:stop": "node obscura-ctl.mjs stop",
+    "obscura:status": "node obscura-ctl.mjs status"
   },
   "keywords": [
     "ai",
@@ -23,15 +30,12 @@
     "career",
     "automation"
   ],
-  "author": "Santiago Fernández de Valderrama <hi@santifer.io> (https://santifer.io)",
-  "homepage": "https://santifer.io",
-  "repository": {
-    "type": "git",
-    "url": "https://github.com/santifer/career-ops"
-  },
   "license": "MIT",
   "dependencies": {
+    "cheerio": "^1.2.0",
     "js-yaml": "^4.1.1",
-    "playwright": "^1.58.1"
+    "playwright": "^1.58.1",
+    "playwright-extra": "^4.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2"
   }
 }

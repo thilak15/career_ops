@@ -1,0 +1,259 @@
+# Top H-1B sponsor companies (FY2025 USCIS ranking, source: h1bmetrics.com).
+# Used by scan-aggregators.mjs to build company-targeted Jooble queries.
+# Ordered roughly by H-1B petition volume (highest first).
+#
+# Curation rules applied:
+#   - Removed per user request: Tata Consultancy Services (TCS), Infosys, Cognizant.
+#   - Removed universities, hospitals, schools, government labs, law firms
+#     (they sponsor heavily but not for tech/AI/ML/data roles).
+#   - Removed obscure pure-staffing / IT body-shop firms (Compunnel, Grandison,
+#     Kforce, Randstad, Synechron, Innova, People Tech, VSoft, Mastech, etc.)
+#     — they only repost other companies' jobs and pollute results.
+#   - Merged entity variants into one canonical name (e.g. all "Amazon ..."
+#     subsidiaries -> Amazon; Deloitte Consulting/Touche/Tax -> Deloitte).
+#
+# Edit freely: one company per line, add/remove as you like.
+# Lines starting with # and blank lines are ignored.
+
+# ── Big tech & product ────────────────────────────────────────────
+Amazon
+Microsoft
+Google
+Apple
+Meta
+Nvidia
+Salesforce
+Adobe
+Oracle
+Cisco
+IBM
+Intel
+Qualcomm
+AMD
+PayPal
+ServiceNow
+LinkedIn
+Uber
+Intuit
+ByteDance
+TikTok
+Netflix
+Snap
+Pinterest
+DoorDash
+Databricks
+Snowflake
+Atlassian
+DocuSign
+Workday
+Stripe
+Block
+Airbnb
+Roblox
+Zoom
+Twilio
+Wayfair
+Expedia
+eBay
+Yahoo
+MongoDB
+Datadog
+Dropbox
+HubSpot
+Zscaler
+Rubrik
+Confluent
+Nutanix
+Pure Storage
+NetApp
+Arista Networks
+Juniper Networks
+Palo Alto Networks
+Fortinet
+F5
+Akamai
+VMware
+Red Hat
+SAP
+MathWorks
+Autodesk
+Coinbase
+Robinhood
+Chewy
+Zillow
+Spotify
+Electronic Arts
+Sony Interactive Entertainment
+GoDaddy
+Audible
+Credit Karma
+Chime
+SoFi
+Coupang
+Indeed
+Axon
+Waymo
+Zoox
+Lyft
+Instacart
+
+# ── Semiconductors & hardware ─────────────────────────────────────
+Micron
+Applied Materials
+KLA
+Lam Research
+Marvell
+Analog Devices
+Texas Instruments
+Microchip Technology
+NXP Semiconductors
+Western Digital
+SanDisk
+ARM
+ASML
+Skyworks Solutions
+ON Semiconductor
+Samsung Semiconductor
+TSMC
+Dell
+HP
+Hewlett Packard Enterprise
+Nokia
+Ericsson
+Motorola Solutions
+Cadence Design Systems
+Synopsys
+
+# ── Finance & fintech ─────────────────────────────────────────────
+JPMorgan Chase
+Goldman Sachs
+Morgan Stanley
+Citi
+Bank of America
+Wells Fargo
+Capital One
+American Express
+US Bank
+BlackRock
+Fidelity Investments
+Charles Schwab
+Vanguard
+Mastercard
+Visa
+FIS
+Fiserv
+Bloomberg
+Barclays
+UBS
+Deutsche Bank
+State Street
+Truist
+BNY Mellon
+Northern Trust
+Citizens Financial Group
+Discover
+Two Sigma
+Citadel
+Jefferies
+RBC Capital Markets
+Intercontinental Exchange
+Moody's
+TransUnion
+Equifax
+Worldpay
+Navy Federal Credit Union
+Northwestern Mutual
+MetLife
+Prudential
+New York Life
+GEICO
+USAA
+LexisNexis Risk Solutions
+
+# ── Consulting & major IT services ────────────────────────────────
+Accenture
+Deloitte
+Ernst & Young
+PwC
+KPMG
+McKinsey
+Boston Consulting Group
+Capgemini
+Wipro
+HCLTech
+Tech Mahindra
+LTIMindtree
+Genpact
+NTT Data
+ZS Associates
+Grant Thornton
+
+# ── Automotive & industrial ───────────────────────────────────────
+Tesla
+General Motors
+Ford
+Rivian
+Lucid Motors
+Stellantis
+Caterpillar
+Cummins
+John Deere
+Honeywell
+Siemens
+Schneider Electric
+Eaton
+Robert Bosch
+Collins Aerospace
+
+# ── Pharma, biotech & healthcare ──────────────────────────────────
+Eli Lilly
+Amgen
+Gilead Sciences
+Bristol Myers Squibb
+AbbVie
+Merck
+Regeneron
+Vertex Pharmaceuticals
+Genentech
+AstraZeneca
+Thermo Fisher Scientific
+Medtronic
+Intuitive Surgical
+Becton Dickinson
+Zoetis
+Takeda
+Illumina
+IQVIA
+McKesson
+Cardinal Health
+CVS Health
+Elevance Health
+Humana
+Cigna
+Optum
+Centene
+Medline
+
+# ── Telecom, media, retail & travel ───────────────────────────────
+AT&T
+T-Mobile
+Verizon
+Comcast
+Charter Communications
+Dish Network
+Disney
+American Airlines
+Delta Air Lines
+FedEx
+JB Hunt
+Cox Automotive
+Walmart
+Target
+Lowe's
+Home Depot
+Best Buy
+Costco
+Nike
+Starbucks
+Nordstrom
+Samsung Electronics

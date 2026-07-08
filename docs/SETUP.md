@@ -3,16 +3,13 @@
 ## Prerequisites
 
 - [Claude Code](https://claude.ai/code) installed and configured
-- Node.js 18+ (for PDF generation and utility scripts)
-- (Optional) Go 1.21+ (for the dashboard TUI)
+- Node.js 18+ (for PDF generation, utility scripts, and the web dashboard)
 
 ## Quick Start (5 steps)
 
-### 1. Clone and install
+### 1. Install
 
 ```bash
-git clone https://github.com/santifer/career-ops.git
-cd career-ops
 npm install
 npx playwright install chromium   # Required for PDF generation
 ```
@@ -71,10 +68,9 @@ node cv-sync-check.mjs      # Check configuration
 node verify-pipeline.mjs     # Check pipeline integrity
 ```
 
-## Build Dashboard (Optional)
+## Run the Dashboard (Optional)
 
 ```bash
-cd dashboard
-go build -o career-dashboard .
-./career-dashboard --path ..  # Opens TUI pipeline viewer
+npm install --prefix dashboard   # first time only
+npm run dashboard                # → http://localhost:3050
 ```

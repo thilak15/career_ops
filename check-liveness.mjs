@@ -14,9 +14,9 @@
  * Exit code: 0 if all active, 1 if any expired or uncertain
  */
 
-import { chromium } from 'playwright';
 import { readFile } from 'fs/promises';
 import { classifyLiveness } from './liveness-core.mjs';
+import { getBrowser } from './lib/browser.mjs';
 
 async function checkUrl(page, url) {
   try {
@@ -79,17 +79,26 @@ async function main() {
   }
 
   let urls;
-  if (args[0] === '--file') {
-    const text = await readFile(args[1], 'utf-8');
-    urls = text.split('\n').map(l => l.trim()).filter(l => l && !l.startsWith('#'));
-  } else {
-    urls = args;
+  let stealth = false;
+  const remaining = [];
+  for (let i = 0; i < args.length; i++) {
+    const a = args[i];
+    if (a === '--stealth') stealth = true;
+    else remaining.push(a);
   }
 
-  console.log(`Checking ${urls.length} URL(s)...\n`);
+  if (remaining[0] === '--file') {
+    const text = await readFile(remaining[1], 'utf-8');
+    urls = text.split('\n').map(l => l.trim()).filter(l => l && !l.startsWith('#'));
+  } else {
+    urls = remaining;
+  }
 
-  const browser = await chromium.launch({ headless: true });
-  const page = await browser.newPage();
+  console.log(`Checking ${urls.length} URL(s)${stealth ? ' (stealth)' : ''}...\n`);
+
+  const { context, isObscura, close } = await getBrowser({ stealth });
+  if (isObscura) console.log('Using Obscura CDP browser via OBSCURA_WS.\n');
+  const page = await context.newPage();
 
   let active = 0, expired = 0, uncertain = 0;
 
@@ -104,7 +113,7 @@ async function main() {
     else uncertain++;
   }
 
-  await browser.close();
+  await close();
 
   console.log(`\nResults: ${active} active  ${expired} expired  ${uncertain} uncertain`);
   if (expired > 0 || uncertain > 0) process.exit(1);

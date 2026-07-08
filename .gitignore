@@ -1,8 +1,16 @@
 # Personal data (user fills these)
+cv.md
 data/applications.md
 data/pipeline.md
 data/scan-history.tsv
+data/pipeline.json
+data/.aggregator-rotation.json
+data/backups/
+data/*.bak
+parked-companies.yml
 reports/*.md
+reports/*.pdf
+reports/temp-*.html
 !reports/.gitkeep
 output/*
 !output/.gitkeep
@@ -15,17 +23,26 @@ batch/tracker-additions/**/*.tsv
 jds/*
 !jds/.gitkeep
 
-# User config and customization (never auto-updated)
+# User config and customization
 config/profile.yml
 portals.yml
 modes/_profile.md
-.update-dismissed
-.update-lock
 
-# Generated
+# Generated / local scratch
 .resolved-prompt-*
 node_modules/
 bun.lock
+dashboard/.next/
+venv/
+scan_jobs.py
+update_pipeline.js
+cleanup_candidates.md
+
+# Aggregator credentials and Obscura runtime artifacts (Workstreams 2 + 3)
+.env.local
+.obscura.pid
+bin/obscura
+bin/obscura-*
 
 # OS
 .DS_Store
@@ -35,5 +52,4 @@ bun.lock
 # Claude Code local
 .claude/settings.local.json
 .claude/memory/
-career-dashboard
 package-lock.json
